@@ -1,0 +1,74 @@
+@import url('./root.css');
+
+/* ========== Comments ========== */
+#commentList {
+  display:flex;
+  flex-direction:column;
+  gap:.75rem;
+  margin-top: 1rem;
+}
+
+.comment {
+  background:var(--surface);
+  border: 1px solid var(--border);
+  border-radius:.6rem;
+  padding: 0.75rem 1rem;
+  animation: rise 0.5s;
+  box-shadow:0 1px 2px rgba(0,0,0,.05);
+}
+
+.comment-head{ /* comment 标题栏 */
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  margin-bottom:.35rem;
+}
+
+.comment-username{ /* 作者 */
+  color:var(--text);
+  font-weight:600;
+  font-size:.95rem;
+}
+
+.comment-date{ /* 时间 */
+  color:var(--muted);
+  font-size:.8rem;
+  margin-left:.5rem;
+  flex-grow:1; /* 时间靠左延展，避免挤在作者旁边 */
+}
+
+.comment-text{ /* 评论正文 */
+  margin:0;
+  color:var(--text);
+  font-size:.95rem;
+  line-height:1.4;
+  white-space:pre-wrap; /* 保留换行 */
+}
+
+.comment-head .delete{ /* 删除按钮 */
+  flex-shrink:0;
+  margin-left:auto;
+}
+
+/* 分页 */
+.page-navigation{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+  margin-top: 1rem;
+}
+.pager{
+  width:36px;
+  height:36px;
+  padding:0;
+  border:none;
+  background-color:var(--surface);
+  background-position:center;
+  background-repeat:no-repeat;
+  background-size:20px 20px;
+}
+.pager:hover{ background-color:#f3f6fc; } /* 背景 */
+.pager.older{ background-image:url('../media/next.png'); }
+.pager.newer{ background-image:url('../media/prev.png'); }
+

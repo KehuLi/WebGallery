@@ -1,0 +1,16 @@
+# OS Files
+Thumbs.db
+.DS_Store
+
+# node.js
+node_modules
+uploads
+db
+certs
+vhost
+vhost.d
+html
+
+.env.prod
+.env
+SSH_KEYS

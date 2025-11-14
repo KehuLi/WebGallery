@@ -1,0 +1,24 @@
+/* ========== Buttons ========== */
+button {
+  margin: 0.25rem;
+  padding: 0.5rem 1rem;
+  cursor: pointer;
+}
+
+/* ========== Navigation Buttons ========== */
+.nav-btn{
+  width:36px;
+  height:36px;
+  padding:0;
+  border:none;
+  background-color:var(--surface);
+  background-position:center;
+  background-repeat:no-repeat;
+  background-size:20px 20px;
+}
+.nav-btn.prev{ background-image:url('../media/prev.png'); }
+.nav-btn.next{ background-image:url('../media/next.png'); }
+.nav-btn.delete{ background-image:url('../media/trash.png'); }
+
+/* ========== Toggle Add Form Button ========== */
+

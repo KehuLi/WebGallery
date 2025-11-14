@@ -1,0 +1,25 @@
+/* ========== Global Styles ========== */
+body {
+  font-family: sans-serif;
+  background-color: #f9f9f9;
+  margin: 1rem;
+  color: var(--text);
+}
+
+:root{
+  --bg:#f4f6fb;
+  --surface:#ffffff;
+  --surface-2:#f0f2f7;
+  --border:#cbd5e1;
+  --text:#1f2933;
+  --muted:#5c6b7c;
+  --primary:#2563eb;
+  --primary-top:#3b82f6; --primary-bottom:#2563eb;
+  --the-blue:#2563eb;
+  --the-blue-dark:#334155;
+  --line-gray:#d3d9e6;
+  --danger:#dc2626;
+  --ring: rgba(37,99,235,.25);
+  --radius: 1rem;
+  --gap: 1rem;
+}

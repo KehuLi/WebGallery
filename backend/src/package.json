@@ -1,0 +1,27 @@
+{
+  "name": "src",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "prod": "NODE_ENV=prod node app.mjs",
+    "dev": "NODE_ENV=dev nodemon app.mjs",
+    "test": "npx mocha"
+  },
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "dotenv": "^17.2.3",
+    "express": "^5.1.0",
+    "express-session": "^1.18.2",
+    "nodemon": "^3.1.10",
+    "@seald-io/nedb": "^4.1.2",
+    "multer": "^2.0.2",
+    "bcrypt": "^5.1.0",
+    "validator": "^13.11.0"
+  },
+  "devDependencies": {
+    "chai": "^4.3.8",
+    "chai-http": "^4.4.0"
+  }
+}
